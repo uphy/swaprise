@@ -42,3 +42,4 @@ pnpm build        # dist/ に静的ファイルを出力
 - [開発（コマンド、構成、URL パラメータ、CI、配信）](docs/dev.md)
 - [オンライン対戦の設計](docs/online-multiplayer.md)
 - [オンラインスコア](docs/online-scores.md)
+<!-- desk test -->
